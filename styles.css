@@ -1,0 +1,190 @@
+
+:root {
+    font-size: 10px;
+    --main-color: #d3ad7f;
+    --black: #131313;
+    --bg: #010103;
+    --border: 0.1rem solid rgba(255, 255, 255, .3); 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif
+}
+
+.caixa-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.caixa-video video {
+    min-width: 100%;
+    min-height: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.mascara {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    z-index: -1;
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background-color: var(--bg);
+    border-bottom: var(--border);
+    width: 100vw;
+}
+
+.header section {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+    padding: 1.5rem 0rem;
+    position: relative;
+}
+
+.header section a img {
+    height: 6rem;
+}
+
+.header section nav a {
+    color: white;
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    transition: 0.2s linear;
+}
+
+.header section nav a:hover {
+    color: var(--main-color);
+    border-bottom: 0.1rem solid var(--main-color);
+    padding-bottom: 0.5rem;
+}
+
+.caixa-principal {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.caixa-principal div {
+    max-width: 60rem;
+}
+
+.caixa-principal div h3 {
+    font-size: 6rem;
+    color: white;
+    text-transform: uppercase;
+}
+
+.caixa-principal div p {
+    font-size: 1.6rem;
+    color: white;
+    font-weight: lighter;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+.botao-link {
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: var(--main-color);
+    color: var(--black);
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: 0.2s linear;
+}
+
+.caixa-principal div a:hover {
+    background-color: var(--black);
+    color: var(--main-color);
+}
+
+.img-cafe {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+.titulo {
+    text-align: center;
+    color: white;
+    font-size: 4rem;
+    padding-bottom: 3,5rem;
+    text-transform: uppercase;
+}
+
+.titulo span {
+    color: var(--main-color);
+}
+
+.caixa-sobre .sobre-container {
+    display: flex;
+    align-items: center;
+    background: var(--black);
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    flex: 1 1 45rem;
+}
+
+.caixa-sobre .sobre-container .sobre-texto {
+    flex: 1 1 45rem;
+    padding: 2rem;
+}
+
+.caixa-sobre .sobre-container .sobre-texto h3 {
+    font-size: 3rem;
+    color: white;
+}
+
+.caixa-sobre .sobre-container .sobre-texto p {
+    font-size: 1.6rem;
+    color: white;
+    padding: 1rem 0;
+    line-height: 1.8;
+    font-weight: lighter;
+}
+
+.modal {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    gap: 20px;
+    z-index: 4;
+    position: fixed;
+    top: 50%;
+    left: -40%;
+    transform: translate(-50%, -50%);
+    transition: left 1s linear;
+}
+
+.mascara-modal {
+    visibility: hidden;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.99) 50%, rgba(10, 12, 16, 0.99) 85%);
+    z-index: 3;
+    inset: 0;
+}

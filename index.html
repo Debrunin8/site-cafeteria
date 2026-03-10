@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>DevBruno - Cafeteria</title>
+</head>
+
+<body>
+    <div class="caixa-video">
+        <video src="./videos/cafe.mp4" loop muted autoplay></video>
+        <div class="mascara"></div>
+    </div>
+
+    <header class="header">
+        <section>
+            <a href="#">
+                <img src="./img/logo.jpg" alt="Logo">
+            </a>
+
+            <nav>
+                    <a href="#">Home</a>
+                    <a href="#">Sobre</a>
+                    <a href="#" onclick="mostrarModal()">Endereço</a>
+            </nav>
+
+        </section>
+    </header>
+
+ 
+    <section class="caixa-principal">
+        <div>
+            <h3>Code com o melhor café da região</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quia</p>
+            <a href="#" class="botao-link">Pegue o seu agora</a>
+        </div>
+    </section>
+  
+
+    <section class="caixa-sobre">
+        <div>
+            <h2 class="titulo"> <span>Sobre</span> Nós</h2>
+            <div class="sobre-container">
+                <div>
+                    <img class="img-cafe" src="./img/cafe.jpg" alt="Café">
+                </div>
+                <div class="sobre-texto">
+                    <h3>O que faz nosso café especial</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quia</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quia</p>
+                    <a class="botao-link">Saiba mais</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal">
+        <h3 class="titulo"><span>Nosso</span> Endereço</h3>
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29634.596661519903!2d-49.63003202577887!3d-21.806386472834248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94be467589002709%3A0x54c03e662abc324e!2sCafel%C3%A2ndia%2C%20SP%2C%2016500-000!5e0!3m2!1spt-BR!2sbr!4v1771988484128!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="mascara-modal" onclick="fecharModal()"></div>
+
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
